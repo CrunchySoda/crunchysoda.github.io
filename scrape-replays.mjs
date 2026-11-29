@@ -109,6 +109,7 @@ const THREAD_GROUPS = {
     "https://www.smogon.com/forums/threads/zu-swiss-iv-round-of-16.3790829/",
     "https://www.smogon.com/forums/threads/zu-swiss-iv-quarter-finals.3791127/",
     "https://www.smogon.com/forums/threads/zu-swiss-iv-semi-finals.3791442/",
+    "https://www.smogon.com/forums/threads/zu-swiss-iv-finals-won-by-michael-jordan.3791749/",
   ],
 };
 
